@@ -1,9 +1,17 @@
 # KonteynerLiman — Gümrük Beyanname ve Konteyner Saha Takip Otomasyonu
+> 📌 Bu repo, 3 kişilik ekip projemiz olan [Efehanmorall/KonteynerLiman](https://github.com/Efehanmorall/KonteynerLiman) reposunun fork'udur.
 
+## Benim Katkım (Yiğit Eymen Menekşe)
+
+Projede aşağıdaki bölümleri ben geliştirdim:
+
+- **Girdi doğrulama:** Kullanıcının girdiği verilerin `if` kontrolleriyle denetlenmesi (boş alan, hatalı format ve geçersiz değer kontrolleri)
+- **Hata yönetimi:** `try-catch` yapılarıyla hatalı girişlerde programın çökmesinin engellenmesi ve kullanıcıya anlaşılır uyarı mesajları gösterilmesi
+- **Ardiye ve durum kuralları:** Konteynerin bekleme süresine ve durumuna göre uygulanan iş kurallarının kodlanması
+- **Sunum:** Geliştirdiğim bölümün ekip adına sunulması
 **T.C. Doğuş Üniversitesi** | Meslek Yüksekokulu – Bilgisayar Programcılığı Programı  
 **Ders:** Nesne Tabanlı Programlama  
 **Öğretim Görevlisi:** Öğr. Gör. Hasan BALCI  
-**Teslim Tarihi:** 20.12.2026
 
 ---
 
